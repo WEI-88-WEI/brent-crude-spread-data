@@ -21,3 +21,7 @@ This repository contains 5 years of daily spread data between:
 ## Chart
 
 ![Brent vs Crude Spread Chart](./brent_crude_spread_5y_chart.svg)
+
+## Interactive Chart
+
+- Open `index.html` in the repo, or use GitHub Pages if enabled.
