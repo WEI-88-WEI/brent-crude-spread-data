@@ -16,3 +16,8 @@ This repository contains 5 years of daily spread data between:
 
 ## Date range
 - 2021-03-19 to 2026-03-19
+
+
+## Chart
+
+![Brent vs Crude Spread Chart](./brent_crude_spread_5y_chart.svg)
